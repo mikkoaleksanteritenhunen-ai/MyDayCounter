@@ -1,0 +1,59 @@
+Name:       harbour-mydaycounter
+Summary:    Personal counter for important dates
+Version:    0.3.0
+Release:    1
+License:    BSD-3-Clause
+URL:        https://github.com/USERNAME/harbour-mydaycounter
+Source0:    %{name}-%{version}.tar.bz2
+
+BuildRequires:  pkgconfig(sailfishapp)
+BuildRequires:  pkgconfig(Qt5Core)
+BuildRequires:  pkgconfig(Qt5Qml)
+BuildRequires:  pkgconfig(Qt5Quick)
+
+Requires:   libsailfishapp
+Requires:   sailfishsilica-qt5
+
+%description
+MyDays Counter helps users organize important dates into folders,
+count down to future events and calculate the time elapsed since
+meaningful dates.
+
+The application supports optional event times, all-day events,
+annually repeating events, customizable folder icons and emoji,
+selectable home page events, event notes, optional memory photos,
+application cover information and local backup and restore.
+
+The event details view can show both the time elapsed since the
+original date and the time remaining until the next yearly
+occurrence.
+
+The quick calculation tool calculates the difference between two
+selected dates as total days, calendar years, months and days, and
+weeks and days. The result can optionally include both selected
+dates.
+
+Folders, events, settings, image references and backups are stored
+locally on the device. Memory photos remain in their original
+locations and the application stores only their local file paths.
+
+The application does not require calendar access, calendar
+synchronization or an internet connection.
+
+%prep
+%autosetup -n %{name}-%{version}
+
+%build
+%qmake5
+%make_build
+
+%install
+rm -rf %{buildroot}
+%qmake5_install
+
+%files
+%license LICENSE
+%{_bindir}/%{name}
+%{_datadir}/applications/%{name}.desktop
+%{_datadir}/icons/hicolor/*/apps/%{name}.png
+%{_datadir}/%{name}

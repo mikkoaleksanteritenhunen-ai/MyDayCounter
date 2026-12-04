@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Name=MyDays Counter
+Name[fi]=Päivälaskuri
+Comment=Keep track of your important dates
+Comment[fi]=Seuraa tärkeisiin päiviin jäljellä olevaa ja niistä kulunutta aikaa
+Icon=harbour-mydaycounter
+Exec=harbour-mydaycounter
+
+[X-Sailjail]
+OrganizationName=fi.mikkotenhunen
+ApplicationName=harbour-mydaycounter
+Permissions=

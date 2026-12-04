@@ -1,0 +1,138 @@
+* Wed Sep 23 2026 Mikko Tenhunen <mikko.tenhunen@kiinteistomestarit.com> 0.2.2
+- Updated MyDays Counter to version 0.2.2
+- Added a Sailfish DatePickerDialog for selecting event dates
+- Added calendar-based date selection for dates from 1930 onwards
+- Added manual date entry for event dates before 1930
+- Added support for historical event dates from year 0001 onwards
+- Added an information message for event dates entered manually before 1930
+- Added safe parsing of event dates in YYYY-MM-DD format
+- Added validation for the actual number of days in each month
+- Added leap year validation for manually entered event dates
+- Added safe JavaScript date creation for historical years
+- Added calendar-based duration calculations in years, months, days, hours, minutes and seconds
+- Added real-time updating of years, months, days, hours, minutes and seconds
+- Added accurate handling of complete calendar years and months
+- Added automatic generation of a unique external identifier for locally created events
+- Added preservation of the existing external event identifier when editing an event
+- Added a fallback external identifier for older events without an identifier
+- Improved the detailed duration display for past and future events
+- Improved birthday and anniversary calculations
+- Improved annual event calculations to show elapsed time from the original event date
+- Improved countdown calculations for the next occurrence of annually repeating events
+- Improved handling of dates at the end of a month
+- Improved handling of months containing 28, 29, 30 or 31 days
+- Improved handling of February 29 in calendar year and month calculations
+- Improved handling and display of historical event dates
+- Improved validation of manually entered dates and times
+- Improved date and time validation error messages
+- Improved event editor instructions for calendar selection and manual date entry
+- Improved event editor behavior when saving an event fails
+- Improved compatibility with older Sailfish OS QML and JavaScript engines
+- Fixed dates before 1930 not being accepted when entered manually
+- Fixed historical event dates being rejected by database date parsing
+- Fixed historical years being interpreted incorrectly by the JavaScript Date constructor
+- Fixed the detailed duration display showing only total days
+- Fixed years and months missing from the detailed duration display
+- Fixed annually repeating events showing elapsed time only from the previous annual occurrence
+- Fixed birthday and anniversary age calculations starting from the previous yearly occurrence
+- Fixed locally created events failing to save because events.external_id was NULL
+- Fixed existing external event identifiers being replaced with an empty value when editing an event
+- Fixed the event editor attempting to add the same page instance to the page stack after a save error
+- Fixed the page stack error caused by two consecutive entries of the same page instance
+- Fixed date calculations around daylight saving time changes
+- Fixed date calculations around leap years and different month lengths
+- Fixed historical dates not being displayed correctly in the event list
+- Fixed copied HTML markup causing invalid QML syntax
+- Removed the dependency on Database.parseDate() when parsing historical event dates
+- Updated the event duration format to include years, months, days, hours, minutes and seconds
+- Updated event date validation examples to include historical dates such as 1900-01-01
+
+* Mon Sep 07 2026 Mikko Tenhunen <mikko.tenhunen@kiinteistomestarit.com> 0.2.1
+- Updated MyDays Counter to version 0.2.1
+- Added optional event time with Sailfish TimePickerDialog
+- Added real-time countdown in days, hours, minutes and seconds
+- Added support for all-day events without a specified time
+- Added selectable home page and application cover event
+- Added a clear indication for the event selected for the home page
+- Added deterministic sorting for events
+- Added improved handling for annually repeating events
+- Added leap day handling for events occurring on February 29
+- Added support for showing February 29 events on February 28 in non-leap years
+- Added event time, notes and external event identifier fields to the database
+- Added automatic database migration for new and missing event fields
+- Added automatic migration for folder icon and position fields
+- Added backup format version 2 with event time and external identifier support
+- Added backward-compatible restore support for version 1 backups
+- Added automatic safety backup before restoring the latest backup
+- Added support for keeping the five latest local backups
+- Added folder and event identifier mapping when restoring backups
+- Added restoration of the selected home page event from a backup
+- Added display of the current home page event mode in settings
+- Added support for including or excluding the current day in calculations
+- Added support for showing or hiding past events
+- Added an expanded selection of folder icons and emoji
+- Added support for entering or pasting a custom folder emoji
+- Added a fallback folder icon when no icon has been selected
+- Added a new About application page
+- Added application purpose, feature, privacy and technical information
+- Added version, developer, platform and storage information to the About page
+- Added information about local backups and application data storage
+- Added information stating that calendar access and synchronization are not required
+- Added Finnish and European origin information
+- Added automatic updating of folder names and icons after editing
+- Added loading state handling for folder and event lists
+- Added database error handling for loading, saving and deleting data
+- Improved folder and event input validation
+- Improved date and time validation
+- Improved handling of missing, invalid and deleted events
+- Improved handling of invalid folder and event identifiers
+- Improved handling of selected home page events after deleting an event
+- Improved handling of selected home page events after deleting a folder
+- Improved handling of selected event identifiers when restoring backups
+- Improved compatibility with older Sailfish OS QML and JavaScript engines
+- Improved application behavior when the database cannot be opened
+- Improved application behavior when invalid backup data is encountered
+- Improved validation of restored folders, events and settings
+- Improved display of events occurring on the current day
+- Improved handling of daylight saving time in day calculations
+- Improved formatting and readability of QML and JavaScript source files
+- Replaced Date.now() with new Date().getTime() where required
+- Replaced unsupported or problematic JavaScript expressions
+- Fixed random-looking event selection on the home page and application cover
+- Fixed selected home page event handling after deleting an event
+- Fixed selected home page event references after restoring a backup
+- Fixed existing event time being lost when editing an event
+- Fixed the empty event list message being displayed before loading completed
+- Fixed folder name and icon not updating after editing a folder
+- Fixed events from the current day being hidden after their specified time
+- Fixed application data functions not returning usable success values
+- Fixed backup restoration when database identifiers change
+- Fixed initialization of missing default settings in an existing database
+- Fixed QML syntax errors caused by copied HTML markup
+- Removed the unavailable calendar import page
+- Removed calendar synchronization dependencies and calendar access definitions
+- Removed the Import from calendar menu command
+- Removed the Show next upcoming event menu command
+- Removed unused calendar manager source and header references
+- Updated the project file to include AboutPage.qml
+- Updated example folder icons with emoji
+- Updated the example summer holiday date
+- Updated application information for MyDays Counter
+- Updated application version to 0.2.0
+
+* Thu Jul 23 2026 Mikko Tenhunen <mikko.tenhunen@kiinteistomestarit.com> 0.1-1
+- Initial release of MyDays Counter
+- Added customizable folders for organizing important dates
+- Added creation, editing and deletion of events
+- Added countdown for future events
+- Added elapsed-time calculation for past events
+- Added calculations in days, months and years
+- Added support for annually repeating events
+- Added customizable folder icons
+- Added automatic display of the next upcoming event
+- Added Sailfish OS application cover
+- Added application settings
+- Added local SQLite data storage
+- Added local backup and restore functionality
+- Added example folders and events
+- Added Sailfish OS icon package
